@@ -18,6 +18,7 @@ The following publications are integrated in this framework:
 - [TSDAE: Using Transformer-based Sequential Denoising Auto-Encoderfor Unsupervised Sentence Embedding Learning](https://arxiv.org/abs/2104.06979) (arXiv 2021)
 - [BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models](https://arxiv.org/abs/2104.08663) (arXiv 2021)
 
+Start with an [embedding example](examples) and three sentences, including one exact repeat. Check that the output preserves the input order and that both copies receive the same similarity to the third sentence. [Documentation](docs) · [Tests](tests) · [Dependencies](requirements.txt)
 
 ## Installation
 We recommend **Python 3.6** or higher, **[PyTorch 1.6.0](https://pytorch.org/get-started/locally/)** or higher and **[transformers v3.1.0](https://github.com/huggingface/transformers)** or higher. The code does **not** work with Python 2.7.
